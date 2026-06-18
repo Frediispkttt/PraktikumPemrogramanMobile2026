@@ -1,0 +1,7 @@
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Tambahkan package http untuk komunikasi REST API
+  http: ^1.2.1
